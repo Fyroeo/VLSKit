@@ -344,5 +344,6 @@ additional terms in [NOTICE](NOTICE). In short, if you distribute an app that us
 This summary is not a substitute for the license. The license covers this repository's
 code only. It grants no right to use JCDecaux's APIs, credentials, data or trademarks.
 
-By submitting a contribution, you license it under the same terms, and you also allow
-Thomas Gontard to distribute it through Apple's App Store and TestFlight under their terms.
+By submitting a contribution, you license it under the same terms. You also allow Thomas
+Gontard to distribute it, alone or as part of an app, on any platform or app store, now or
+in the future, under the terms that platform requires.
