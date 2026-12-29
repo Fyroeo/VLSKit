@@ -1,0 +1,37 @@
+VLSKit
+Copyright (C) 2026 Thomas Gontard
+https://github.com/Fyroeo/VLSKit
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of version 3 of the GNU General Public License as published by the
+Free Software Foundation, supplemented by the additional terms below.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the LICENSE file for the full license text.
+
+
+ADDITIONAL TERMS UNDER SECTION 7 OF THE GNU GPL, VERSION 3
+
+a) Attribution (section 7(b)). You must preserve this NOTICE file and the
+   copyright notices in the source files. If a work containing this material
+   has an interactive user interface, its Appropriate Legal Notices must
+   include the following author attribution:
+
+       Based on VLSKit by Thomas Gontard
+       https://github.com/Fyroeo/VLSKit
+
+b) Origin (section 7(c)). You must not misrepresent the origin of this
+   material. Modified versions must be marked in reasonable ways as different
+   from the original version.
+
+c) Names (section 7(e)). No rights are granted under trademark law to use the
+   "VLSKit" name, logo or app icon as the name or branding of another work.
+   Naming VLSKit to give the attribution above is allowed.
+
+
+THIRD PARTIES
+
+VLSKit is unofficial. It is not affiliated with, endorsed by, or supported by
+JCDecaux. This license covers the code in this repository only. It grants no
+right to use JCDecaux's APIs, credentials, data or trademarks.

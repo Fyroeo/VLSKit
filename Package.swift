@@ -1,4 +1,7 @@
 // swift-tools-version: 5.9
+// Copyright (C) 2026 Thomas Gontard. Additional terms: see NOTICE.
+// SPDX-License-Identifier: GPL-3.0-only
+
 import PackageDescription
 
 let package = Package(

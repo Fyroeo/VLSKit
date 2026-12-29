@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Thomas Gontard. Additional terms: see NOTICE.
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// A partner shop for the contract, for example a badge pickup point or a repair shop.
