@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Thomas Gontard. Additional terms: see NOTICE.
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// A "report a defect" category from `GET /contracts/{contract}/defect-types`.

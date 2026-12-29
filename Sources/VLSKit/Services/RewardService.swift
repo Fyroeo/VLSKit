@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Thomas Gontard. Additional terms: see NOTICE.
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// This service manages the reward points that an account earns and spends.

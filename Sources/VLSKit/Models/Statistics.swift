@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Thomas Gontard. Additional terms: see NOTICE.
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// A usage statistic for an account, shown on the app's "your impact" screen.

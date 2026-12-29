@@ -329,3 +329,20 @@ See [API_REFERENCE.md](API_REFERENCE.md) for the full API surface: every endpoin
 model field, and the login flow. API_REFERENCE.md also holds the Legal and ToS notes.
 Read those notes before you ship anything built on the
 private, authenticated path.
+
+## License
+
+Copyright (C) 2026 Thomas Gontard.
+
+VLSKit is licensed under the [GNU General Public License v3.0](LICENSE), with the
+additional terms in [NOTICE](NOTICE). In short, if you distribute an app that uses this library, you must:
+
+- publish the complete source code of your app under GPLv3;
+- keep the copyright notices and credit VLSKit in your app's legal notices;
+- not present the original work as your own, or reuse the VLSKit name or branding.
+
+This summary is not a substitute for the license. The license covers this repository's
+code only. It grants no right to use JCDecaux's APIs, credentials, data or trademarks.
+
+By submitting a contribution, you license it under the same terms, and you also allow
+Thomas Gontard to distribute it through Apple's App Store and TestFlight under their terms.
